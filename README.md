@@ -1,4 +1,4 @@
-# student-management-system
+# Student-Management-System
 A Student Management System built using Python and MySQL to manage student records efficiently.
 ## Features
 - Add new students
