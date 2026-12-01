@@ -157,7 +157,7 @@ def update_student():
             if new_name == "":
                 print("Name cannot be empty!")
                 continue
-            if not all (part.isalpha() for part in name.split()):
+            if not all (part.isalpha() for part in new_name.split()):
                 print("Name must contain alphabets only!")
                 continue
             else:
